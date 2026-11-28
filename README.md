@@ -1,4 +1,4 @@
-# ER:LC Control Panel *(Temporary doesn't work)*
+# ER:LC Control Panel *(Temporary doesn't work cuz of update)*
 
 A web control panel for controling an [Emergency Response: Liberty County](https://roblox.com) private server. 
 
